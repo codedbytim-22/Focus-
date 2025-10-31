@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "792627601547",
+    "project_id": "mycrudap",
+    "storage_bucket": "mycrudap.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:792627601547:android:d828aa48e650017e4f348e",
+        "android_client_info": {
+          "package_name": "com.macharia.focus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDooFB5HdpmfpaS8jmgg-lYyKbko1ZlpTs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
